@@ -1,0 +1,45 @@
+BasedOnStyle: LLVM
+
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ContinuationIndentWidth: 4
+
+BreakBeforeBraces: Attach
+AllowShortBlocksOnASingleLine: false
+AllowShortFunctionsOnASingleLine: false
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+
+SpaceBeforeParens: Never
+SpaceAfterCStyleCast: false
+SpacesInParentheses: false
+SpacesInAngles: false
+SpaceInEmptyParentheses: false
+SpaceBeforeAssignmentOperators: true
+SpaceAroundOperators: true
+
+SpaceBeforeIfParen: false
+SpaceBeforeForParen: false
+SpaceBeforeWhileParen: false
+SpaceBeforeSwitchParen: false
+SpaceBeforeCatchParen: false
+
+ColumnLimit: 100
+AlwaysBreakTemplateDeclarations: No
+PenaltyBreakBeforeFirstCallParameter: 200
+PenaltyReturnTypeOnItsOwnLine: 1000
+
+IncludeBlocks: Regroup
+SortIncludes: true
+
+NamespaceIndentation: None
+
+Standard: Cpp11
+AccessModifierOffset: -4
+ConstructorInitializerAllOnOneLineOrOnePerLine: true
+AllowAllParametersOfDeclarationOnNextLine: true
+
+InsertTrailingCommas: None
+KeepEmptyLinesAtTheStartOfBlocks: false
+SpacesInCStyleCastParentheses: false
